@@ -11,6 +11,10 @@ Build a small company's Active Directory environment from scratch, secure it wit
 <img width="814" height="462" alt="Lab Diagram" src="https://github.com/user-attachments/assets/703ac393-79dc-4bf1-8c28-72d9790329e5" />
 
 ## What I built
+<img width="751" height="526" alt="AD" src="https://github.com/user-attachments/assets/49371496-caa4-4945-9d8e-567f49e20087" />
+
+<img width="1004" height="533" alt="Group Policies" src="https://github.com/user-attachments/assets/429eb99c-2348-4c7c-842d-c8d24dba5597" />
+
 - **Domain:** a Windows Server 2025 domain controller (DC01) running AD DS, DNS and DHCP for lab.internal
 - **Workstation:** a Windows 11 Enterprise PC (CLIENT01) joined to the domain
 - **Users:** 25 employee accounts across IT, HR and Finance, plus a separate admin account
@@ -25,6 +29,12 @@ Build a small company's Active Directory environment from scratch, secure it wit
 - An HR user was denied access to the HR folder, Her account was never added to the GG-HR group, Added her to the group, then had her sign in again
 
 - An account lockout wasn't recorded in the security log, User Account Management auditing was turned off, Turned it on in Group Policy, then confirmed event 4740
+
+<img width="1624" height="1081" alt="Event Log" src="https://github.com/user-attachments/assets/bfb1b19d-c6d9-439a-a286-c2e90efcf7ca" />
+
+<img width="1111" height="626" alt="Updating policy cmd" src="https://github.com/user-attachments/assets/8c5536e8-8372-4029-a817-aa36037b5b90" />
+
+<img width="1620" height="1077" alt="Lockout Log" src="https://github.com/user-attachments/assets/16ce4aa3-d874-45a9-a748-c229eef86d1d" />
 
 Full write-ups are in the troubleshooting tickets.
 
